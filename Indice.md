@@ -3,4 +3,4 @@ Esta e a wiki oficial da equipe universitaria de producao de jogos Rio Puc Games
  * Historia da equipe
  * Referencias de Game Design 
  * Referencias de Arte 
- * [Referencias de Programacao](_)
+ * [Referencias de Programacao](Referencias-de-Programacao)
